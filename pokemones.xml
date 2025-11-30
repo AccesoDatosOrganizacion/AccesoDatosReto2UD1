@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Pokemones>
+    <Pokemon>
+        <Nombre>Pikachu</Nombre>
+        <Apodo>Sparky</Apodo>
+        <Nivel>12</Nivel>
+        <Movimientos>Impactrueno,Placaje</Movimientos>
+        <NumeroPokedex>25</NumeroPokedex>
+    </Pokemon>
+    <Pokemon>
+        <Nombre>Bulbasaur</Nombre>
+        <Apodo>Leafy</Apodo>
+        <Nivel>10</Nivel>
+        <Movimientos>Látigo Cepa,Placaje</Movimientos>
+        <NumeroPokedex>1</NumeroPokedex>
+    </Pokemon>
+</Pokemones>

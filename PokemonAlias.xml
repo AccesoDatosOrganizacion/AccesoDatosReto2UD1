@@ -1,0 +1,7 @@
+<Pokemon>
+  <Level>25</Level>
+  <nombre>Pikachu</nombre>
+  <apodo>Sparky</apodo>
+  <movimientos>Impactrueno, Placaje, Ataque Rápido, Rayo</movimientos>
+  <NumeroPokedex>25</NumeroPokedex>
+</Pokemon>
