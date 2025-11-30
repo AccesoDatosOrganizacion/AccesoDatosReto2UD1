@@ -16,7 +16,7 @@ public class PokemonEscrituraXML {
             DocumentBuilder builder = factory.newDocumentBuilder();
             Document doc = builder.newDocument();
 
-            // 2. Crear elemento raíz <Pokemones>
+            // 2. Crear elemento raíz <Pokemones>a
             Element raiz = doc.createElement("Pokemones");
             doc.appendChild(raiz);
 
