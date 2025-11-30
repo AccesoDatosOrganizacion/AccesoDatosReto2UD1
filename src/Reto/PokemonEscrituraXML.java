@@ -11,7 +11,7 @@ import java.util.List;
 public class PokemonEscrituraXML {
     public static void escribirA_XML(List<Pokemon> lista, String archivoXML) {
         try {
-            // 1. Preparar documento DOM vacío
+            // 1. Preparar documento DOM vacío ya esta configurado mi github
             DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
             DocumentBuilder builder = factory.newDocumentBuilder();
             Document doc = builder.newDocument();
